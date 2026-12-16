@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T22:21:48.998688+00:00",
+  "title": "Design System: chips-sound",
+  "extensions": {
+    "colorMeta": {
+      "slate": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#24272b",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404245",
+          "#5e6166",
+          "#7f8387",
+          "#a2a5aa",
+          "#c6c9cd",
+          "#eceff2"
+        ]
+      },
+      "slate-deep": {
+        "role": "neutral",
+        "displayName": "Slate Deep",
+        "canonical": "#1c1e21",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5f6164",
+          "#808286",
+          "#a3a5a9",
+          "#c7c9cc",
+          "#edeef1"
+        ]
+      },
+      "slate-raise": {
+        "role": "neutral",
+        "displayName": "Slate Raise",
+        "canonical": "#2d3136",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4246",
+          "#5e6266",
+          "#7e8389",
+          "#a1a5ab",
+          "#c6c9ce",
+          "#eceff3"
+        ]
+      },
+      "slate-hover": {
+        "role": "neutral",
+        "displayName": "Slate Hover",
+        "canonical": "#33373d",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4247",
+          "#5e6167",
+          "#7e838a",
+          "#a1a5ac",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#3a3e44",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4247",
+          "#5e6167",
+          "#7e8389",
+          "#a1a5ab",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Line Strong",
+        "canonical": "#4a4f56",
+        "tonalRamp": [
+          "#090b0e",
+          "#232529",
+          "#3f4247",
+          "#5d6268",
+          "#7d838a",
+          "#a1a5ac",
+          "#c5c9cf",
+          "#ebeff4"
+        ]
+      },
+      "hatch": {
+        "role": "neutral",
+        "displayName": "Hatch",
+        "canonical": "#2a2d31",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404245",
+          "#5e6165",
+          "#7f8387",
+          "#a2a5aa",
+          "#c6c9cd",
+          "#eceff2"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#ecebe6",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#43423f",
+          "#62615d",
+          "#83827e",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeeb"
+        ]
+      },
+      "chalk-soft": {
+        "role": "neutral",
+        "displayName": "Chalk Soft",
+        "canonical": "#c9c8c2",
+        "tonalRamp": [
+          "#0b0b09",
+          "#262522",
+          "#43423e",
+          "#62615d",
+          "#83827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeeb"
+        ]
+      },
+      "dust": {
+        "role": "neutral",
+        "displayName": "Dust",
+        "canonical": "#9a9da3",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404246",
+          "#5f6166",
+          "#7f8288",
+          "#a2a5aa",
+          "#c7c9ce",
+          "#eceef2"
+        ]
+      },
+      "rec": {
+        "role": "primary",
+        "displayName": "Record Red",
+        "canonical": "#e0483c",
+        "tonalRamp": [
+          "#260000",
+          "#4f0000",
+          "#7c110e",
+          "#ac2b23",
+          "#dd463a",
+          "#fb7768",
+          "#ffa595",
+          "#ffd2c4"
+        ]
+      },
+      "rec-deep": {
+        "role": "primary",
+        "displayName": "Clip Shadow",
+        "canonical": "#5a1f1a",
+        "tonalRamp": [
+          "#190403",
+          "#3b1a16",
+          "#60342e",
+          "#884f49",
+          "#b16e65",
+          "#d0938b",
+          "#f0bab2",
+          "#ffe2db"
+        ]
+      },
+      "rec-line": {
+        "role": "primary",
+        "displayName": "Error Line",
+        "canonical": "#6b2e28",
+        "tonalRamp": [
+          "#1a0403",
+          "#3b1a16",
+          "#60332e",
+          "#884f48",
+          "#b16d65",
+          "#d1938b",
+          "#f0bab2",
+          "#ffe2db"
+        ]
+      },
+      "rec-text": {
+        "role": "primary",
+        "displayName": "Error Chalk",
+        "canonical": "#f3c2bc",
+        "tonalRamp": [
+          "#150706",
+          "#341e1c",
+          "#563936",
+          "#7b5652",
+          "#a27670",
+          "#c29a95",
+          "#e3c0bb",
+          "#ffe6e3"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "#f0a43a",
+        "tonalRamp": [
+          "#1c0300",
+          "#3f1a00",
+          "#653400",
+          "#8d5100",
+          "#b77000",
+          "#d69642",
+          "#f5bd7a",
+          "#ffe5af"
+        ]
+      },
+      "amber-ground": {
+        "role": "secondary",
+        "displayName": "Amber Ground",
+        "canonical": "#2e2a22",
+        "tonalRamp": [
+          "#0d0b08",
+          "#272520",
+          "#45423b",
+          "#656159",
+          "#868278",
+          "#a9a59c",
+          "#ccc9c1",
+          "#f1eee8"
+        ]
+      },
+      "amber-line": {
+        "role": "secondary",
+        "displayName": "Amber Line",
+        "canonical": "#5a4a2c",
+        "tonalRamp": [
+          "#100a02",
+          "#2c2414",
+          "#4c402b",
+          "#6e5f45",
+          "#918061",
+          "#b2a387",
+          "#d5c7af",
+          "#f8edd9"
+        ]
+      },
+      "amber-text": {
+        "role": "secondary",
+        "displayName": "Amber Chalk",
+        "canonical": "#f3d9a8",
+        "tonalRamp": [
+          "#120a00",
+          "#2f230a",
+          "#4f3f20",
+          "#725e37",
+          "#977f51",
+          "#b7a27a",
+          "#d9c7a4",
+          "#fcedd0"
+        ]
+      },
+      "bar-yellow": {
+        "role": "tertiary",
+        "displayName": "Bar Yellow",
+        "canonical": "#e3cf4f",
+        "tonalRamp": [
+          "#120a00",
+          "#2f2400",
+          "#504200",
+          "#726100",
+          "#978300",
+          "#b7a73d",
+          "#d9cb77",
+          "#fbf1ad"
+        ]
+      },
+      "bar-cyan": {
+        "role": "tertiary",
+        "displayName": "Bar Cyan",
+        "canonical": "#3fb6c9",
+        "tonalRamp": [
+          "#001017",
+          "#002d36",
+          "#004d59",
+          "#006f7e",
+          "#0093a5",
+          "#57b5c5",
+          "#8cd7e5",
+          "#befbff"
+        ]
+      },
+      "bar-green": {
+        "role": "tertiary",
+        "displayName": "Bar Green",
+        "canonical": "#5fb35a",
+        "tonalRamp": [
+          "#001100",
+          "#002f00",
+          "#145012",
+          "#2b7328",
+          "#459841",
+          "#73b96e",
+          "#a0dc9a",
+          "#cdfec8"
+        ]
+      },
+      "bar-magenta": {
+        "role": "tertiary",
+        "displayName": "Bar Magenta",
+        "canonical": "#c4569f",
+        "tonalRamp": [
+          "#1e0014",
+          "#430832",
+          "#6a2053",
+          "#953977",
+          "#c1549c",
+          "#e07fbd",
+          "#ffaade",
+          "#ffd5ff"
+        ]
+      },
+      "bar-blue": {
+        "role": "tertiary",
+        "displayName": "Bar Blue",
+        "canonical": "#5b7fe0",
+        "tonalRamp": [
+          "#020629",
+          "#102051",
+          "#263d7d",
+          "#3e5bac",
+          "#597cdc",
+          "#80a2f7",
+          "#a8c7ff",
+          "#d3eeff"
+        ]
+      },
+      "bar-violet": {
+        "role": "tertiary",
+        "displayName": "Bar Violet",
+        "canonical": "#9a7fe0",
+        "tonalRamp": [
+          "#0e0324",
+          "#29194a",
+          "#473473",
+          "#67509f",
+          "#896ecd",
+          "#ab95e9",
+          "#cebcff",
+          "#f2e4ff"
+        ]
+      },
+      "bar-mint": {
+        "role": "tertiary",
+        "displayName": "Bar Mint",
+        "canonical": "#7fc9a8",
+        "tonalRamp": [
+          "#001007",
+          "#022d1e",
+          "#194d39",
+          "#306f56",
+          "#4a9374",
+          "#77b499",
+          "#a3d7be",
+          "#cffae5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-time": {
+        "displayName": "Display Time",
+        "purpose": "Duration/timecode field only."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Slate field values: session, scene, take."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Empty-state headings, uppercase."
+      },
+      "title-readout": {
+        "displayName": "Title Readout",
+        "purpose": "Disk budget figure."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Lane channel names, editable in place."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default UI text; device names at 600."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Channel rows, notices, gain values, budget meta."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Device meta, readouts, hints, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Slate field labels, column headers, rail head; uppercase, Dust."
+      },
+      "key": {
+        "displayName": "Key",
+        "purpose": "Keyboard caps."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 8px 24px rgba(0, 0, 0, 0.35)",
+        "purpose": "Floating notice over the lanes only."
+      },
+      {
+        "name": "thumb",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.4)",
+        "purpose": "Range slider thumb."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and keyframe."
+      },
+      {
+        "name": "hover",
+        "value": "150ms",
+        "purpose": "Hover fills, borders, record-button scale."
+      },
+      {
+        "name": "state",
+        "value": "200ms to 220ms",
+        "purpose": "Switch knob, record core morph, notice rise."
+      },
+      {
+        "name": "stripes",
+        "value": "300ms",
+        "purpose": "Clapstick stripe grow and idle/recording opacity."
+      },
+      {
+        "name": "clap",
+        "value": "340ms",
+        "purpose": "Clapstick snap on record start and marker: rotate -5deg to 0 with a -0.6deg rebound."
+      },
+      {
+        "name": "blink",
+        "value": "1s steps(2, start) infinite",
+        "purpose": "Live recording dot."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Clap and blink off, all transitions 0ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "1180px"
+      },
+      {
+        "name": "compact",
+        "value": "1040px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Record Button",
+      "kind": "custom",
+      "refersTo": "record-button",
+      "description": "Signature transport control; red disc in a chalk ring, morphs to a square while recording.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-rec\" aria-pressed=\"false\" aria-label=\"Record\"><span></span></button><button class=\"ds-rec\" aria-pressed=\"true\" aria-label=\"Stop\"><span></span></button></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-row{display:flex;gap:24px;padding:16px;background:var(--slate-deep)}.ds-rec{width:76px;height:76px;border-radius:50%;border:3px solid var(--chalk);background:none;display:grid;place-items:center;cursor:pointer;transition:transform 150ms var(--ease)}.ds-rec span{width:52px;height:52px;border-radius:50%;background:var(--rec);transition:width 220ms var(--ease),height 220ms var(--ease),border-radius 220ms var(--ease)}.ds-rec:hover{transform:scale(1.04)}.ds-rec:active{transform:scale(0.97)}.ds-rec[aria-pressed=\"true\"] span{width:28px;height:28px;border-radius:4px}.ds-rec:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}"
+    },
+    {
+      "name": "Clapstick Band",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Header stripe band: hinge plus one diagonal-striped cell per armed channel colour.",
+      "html": "<div class=\"ds-sticks\"><div class=\"ds-hinge\"></div><div class=\"ds-stripes\"><i style=\"--k:#e3cf4f\"></i><i style=\"--k:#3fb6c9\"></i><i style=\"--k:#5fb35a\"></i><i style=\"--k:#c4569f\"></i><i style=\"--k:#5b7fe0\"></i></div></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-sticks{display:grid;grid-template-columns:84px 1fr;height:30px;background:var(--slate-deep);border-bottom:1px solid var(--line)}.ds-hinge{background:var(--slate-raise);border-right:1px solid var(--line)}.ds-stripes{display:flex;overflow:hidden}.ds-stripes i{flex:1;background:repeating-linear-gradient(-55deg,var(--k) 0 26px,var(--slate-deep) 26px 52px)}"
+    },
+    {
+      "name": "Slate Field",
+      "kind": "custom",
+      "refersTo": "slate-field-value",
+      "description": "Condensed label over a large condensed numeral with steppers, closed by a hairline rule.",
+      "html": "<div class=\"ds-fields\"><div class=\"ds-field\"><span class=\"ds-cond\">Scene</span><div class=\"ds-val\"><button class=\"ds-step\" aria-label=\"Previous\">&minus;</button>01<button class=\"ds-step\" aria-label=\"Next\">+</button></div></div><div class=\"ds-field\"><span class=\"ds-cond ds-live\">Kayıtta</span><div class=\"ds-val ds-time\">00:12:48</div></div></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-fields{display:flex;align-items:center;padding:12px 28px 14px;background:var(--slate-deep);color:var(--chalk);font-variant-numeric:tabular-nums}.ds-field{display:grid;gap:2px;padding-right:28px;margin-right:28px;border-right:1px solid var(--line)}.ds-cond{font:600 12px/1.4 var(--font-slate);text-transform:uppercase;letter-spacing:0.12em;color:var(--dust)}.ds-live{color:var(--rec)}.ds-val{font:600 40px/1 var(--font-slate);letter-spacing:0.01em;display:flex;align-items:center;gap:6px}.ds-time{font-size:48px}.ds-step{width:22px;height:22px;display:grid;place-items:center;border-radius:4px;border:0;background:none;color:var(--dust);font:600 16px/1 var(--font-ui);cursor:pointer}.ds-step:hover{background:var(--slate-hover);color:var(--chalk)}.ds-step:active{background:var(--slate-raise)}:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}"
+    },
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Transport/secondary button with stroked icon and key cap.",
+      "html": "<button class=\"ds-btn\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 14V2.5\"/><path d=\"M3.5 3h8l-1.8 3 1.8 3h-8\"/></svg>İşaret <kbd class=\"ds-kbd\">M</kbd></button>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-btn{height:36px;padding:0 14px;border:1px solid var(--line);border-radius:6px;display:inline-flex;align-items:center;gap:8px;font:500 14px/1.4 var(--font-ui);color:var(--chalk);background:var(--slate-raise);cursor:pointer;transition:background 150ms var(--ease),border-color 150ms var(--ease)}.ds-btn:hover{background:var(--slate-hover);border-color:#4a4f56}.ds-btn:active{background:var(--slate-deep)}.ds-btn:disabled{opacity:0.4;cursor:not-allowed}.ds-btn svg{width:16px;height:16px}.ds-kbd{font:600 11px/1 var(--font-slate);letter-spacing:0.08em;padding:3px 5px;border-radius:3px;border:1px solid var(--line);color:var(--dust)}:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}"
+    },
+    {
+      "name": "Device Switch",
+      "kind": "input",
+      "refersTo": "switch-on",
+      "description": "Enables a capture device in the rail.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-switch\" role=\"switch\" aria-checked=\"false\" aria-label=\"Off\"></button><button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\" aria-label=\"On\"></button></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-row{display:flex;gap:16px;padding:16px;background:var(--slate-deep)}.ds-switch{width:34px;height:20px;border-radius:10px;border:0;background:var(--line);position:relative;cursor:pointer;transition:background 150ms var(--ease)}.ds-switch::after{content:\"\";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--dust);transition:transform 200ms var(--ease),background 200ms var(--ease)}.ds-switch[aria-checked=\"true\"]{background:var(--chalk-soft)}.ds-switch[aria-checked=\"true\"]::after{transform:translateX(14px);background:var(--slate-deep)}.ds-switch:hover{filter:brightness(1.1)}.ds-switch:active::after{width:16px}:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}"
+    },
+    {
+      "name": "Channel Row",
+      "kind": "chip",
+      "refersTo": "channel-row",
+      "description": "Rail row: arm mark (armed, off, struck), channel swatch, name, activity dot.",
+      "html": "<div class=\"ds-chs\"><div class=\"ds-ch\"><button class=\"ds-mb\" aria-pressed=\"true\" aria-label=\"Armed\"><span class=\"ds-mark\"></span></button><span class=\"ds-sw\" style=\"--k:#e3cf4f\"></span><span>Konuşmacı 1</span><span class=\"ds-dot ds-on\"></span></div><div class=\"ds-ch\"><button class=\"ds-mb\" aria-pressed=\"false\" aria-label=\"Off\"><span class=\"ds-mark\"></span></button><span class=\"ds-sw\" style=\"--k:#3fb6c9\"></span><span>Konuşmacı 2</span><span class=\"ds-dot ds-hot\"></span></div><div class=\"ds-ch ds-lost\"><button class=\"ds-mb\" aria-pressed=\"true\" aria-label=\"No signal\"><span class=\"ds-mark ds-struck\"></span></button><span class=\"ds-sw\" style=\"--k:#5fb35a\"></span><span>Konuşmacı 3</span><span class=\"ds-dot\"></span></div></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-chs{display:grid;gap:2px;padding:12px 20px;background:var(--slate-deep);color:var(--chalk);font:400 13px/1.4 var(--font-ui);width:280px}.ds-ch{display:grid;grid-template-columns:18px 4px 1fr auto;align-items:center;gap:10px;padding:5px 6px;margin:0 -6px;border-radius:5px}.ds-ch:hover{background:var(--slate-raise)}.ds-lost span:nth-child(3){color:var(--dust)}.ds-mb{display:grid;place-items:center;width:22px;height:22px;margin:-3px;border-radius:4px;border:0;background:none;cursor:pointer}.ds-mb:hover{background:var(--slate-hover)}.ds-mb:active{background:var(--slate-raise)}.ds-mark{width:16px;height:16px;border:2px solid var(--chalk);border-radius:3px;display:block;position:relative}[aria-pressed=\"true\"]>.ds-mark{background:var(--chalk)}.ds-struck::after{content:\"\";position:absolute;left:-3px;right:-3px;top:50%;height:2px;background:var(--rec);transform:rotate(-35deg)}.ds-sw{width:4px;height:16px;border-radius:1px;background:var(--k)}.ds-dot{width:7px;height:7px;border-radius:50%;background:var(--line)}.ds-on{background:var(--chalk-soft)}.ds-hot{background:var(--amber)}:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}"
+    },
+    {
+      "name": "Segmented Meter",
+      "kind": "custom",
+      "refersTo": "meter-cell",
+      "description": "24-cell level meter on the shared dB grid: chalk, amber when hot, hatched red top cell, chalk peak hold.",
+      "html": "<div class=\"ds-mw\"><div class=\"ds-meter\"><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on hot\"></i><i class=\"on hot\"></i><i class=\"on hot\"></i><i class=\"on hot\"></i><i class=\"on hot\"></i><i class=\"hold hot\"></i><i></i><i></i><i></i><i class=\"on top\"></i></div><div class=\"ds-ro\"><span>rms -14.2</span><span>tepe -3.1</span></div></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-mw{display:grid;gap:6px;width:260px;padding:16px;background:var(--slate);font:400 12px/1.4 var(--font-ui);font-variant-numeric:tabular-nums}.ds-meter{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;height:14px}.ds-meter i{background:var(--slate-raise);border-radius:1px}.ds-meter i.on{background:var(--chalk-soft)}.ds-meter i.on.hot{background:var(--amber)}.ds-meter i.on.top{background:repeating-linear-gradient(45deg,var(--rec) 0 3px,var(--rec-deep) 3px 6px)}.ds-meter i.hold{background:var(--chalk)}.ds-meter i.hold.hot{background:var(--amber)}.ds-ro{display:flex;justify-content:space-between;color:var(--dust)}"
+    },
+    {
+      "name": "Hint",
+      "kind": "card",
+      "refersTo": "hint",
+      "description": "Inline amber note under a device; quiet variant for advisory text.",
+      "html": "<div class=\"ds-wrap\"><p class=\"ds-hint\">Bu mikrofon açıkken AirPods sesi telefon kalitesine düşer.</p><p class=\"ds-hint ds-quiet\">Açınca kulaklık sesi telefon kalitesine düşer.</p></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-wrap{display:grid;gap:10px;width:260px;padding:16px 20px;background:var(--slate-deep)}.ds-hint{margin:0;padding:8px 10px;border-radius:5px;font:400 12px/1.4 var(--font-ui);background:var(--amber-ground);border:1px solid var(--amber-line);color:#f3d9a8}.ds-quiet{background:transparent;border-color:var(--line);color:var(--dust)}"
+    },
+    {
+      "name": "Floating Notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Warning/error bar floating over the lanes so a take never shifts.",
+      "html": "<div class=\"ds-notice\"><span class=\"ds-grow\">Disk alanı azalıyor: 18 dk kaldı.</span><button class=\"ds-link\">Klasörü değiştir</button><button class=\"ds-x\" aria-label=\"Kapat\"><svg viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\"/></svg></button></div>",
+      "css": ":host{--slate:#24272b;--slate-deep:#1c1e21;--slate-raise:#2d3136;--slate-hover:#33373d;--line:#3a3e44;--chalk:#ecebe6;--chalk-soft:#c9c8c2;--dust:#9a9da3;--rec:#e0483c;--rec-deep:#5a1f1a;--amber:#f0a43a;--amber-ground:#2e2a22;--amber-line:#5a4a2c;--ease:cubic-bezier(0.16,1,0.3,1);--font-ui:\"Barlow\",system-ui,-apple-system,sans-serif;--font-slate:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif}.ds-notice{display:flex;align-items:center;gap:16px;max-width:760px;padding:12px 12px 12px 16px;border-radius:6px;border:1px solid var(--amber-line);background:var(--slate-deep);box-shadow:0 8px 24px rgba(0,0,0,0.35);font:400 13px/1.4 var(--font-ui);color:#f3d9a8;animation:ds-rise 220ms var(--ease)}.ds-grow{flex:1}.ds-link{background:none;border:0;color:inherit;font:500 13px/1.4 var(--font-ui);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.ds-link:hover{color:var(--chalk)}.ds-link:active{opacity:0.8}.ds-x{display:grid;place-items:center;width:24px;height:24px;border-radius:4px;border:0;background:none;color:inherit;opacity:0.7;cursor:pointer}.ds-x:hover{opacity:1;background:rgba(255,255,255,0.06)}.ds-x:active{background:rgba(255,255,255,0.1)}:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}@keyframes ds-rise{from{transform:translateY(8px);opacity:0}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clapperboard",
+    "overview": "The recording window is a film slate. The header is the board itself: a clapstick band of diagonal stripes on top, then the take announced in chalk (Oturum, Scene, Take, duration) in big condensed numerals across charcoal. Every armed microphone owns one stripe colour of that clapstick, and the same colour follows it as the bar in the rail, the chip at the head of its lane, and its waveform. When a take starts or a marker drops, the clapstick snaps shut and a chalk line falls through every lane. The window is something you read across a table, not a panel you study.\n\nThe world is built from three materials only: charcoal slate in four close values, chalk in three strengths (chalk, chalk-soft, dust), and colour bars that belong to channels. Structure comes from hairline rules, not boxes; lanes, devices and slate fields are separated by 1px lines on the same ground. Red is reserved for the act of recording and for loss (clip, struck channel, error); amber means \"watch this\" (hot level, low disk, Bluetooth degradation). The category default, a black DAW with green-yellow-red LED ladders, is explicitly refused: levels climb in chalk, turn amber when hot, and the top cell is hatched red.",
+    "keyCharacteristics": [
+      "Chalk on slate: charcoal grounds, warm off-white type, no pure black or white.",
+      "One colour per channel, carried everywhere that channel appears.",
+      "Condensed uppercase slate labels over large condensed numerals; tabular figures throughout.",
+      "Hairline rules instead of cards; flat at rest.",
+      "Diagonal hatching as the world's warning texture (clapstick, clip cell, silent lane).",
+      "State is never colour-only: shape changes (circle to square, filled to hollow to struck, hatch) carry it too."
+    ],
+    "rules": [
+      {
+        "name": "The Owned Colour Rule",
+        "body": "A hue other than red or amber appears only because a channel owns it; a channel's colour appears in its rail bar, its lane chip, its waveform and its clapstick stripe, and nowhere else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Signals Rule",
+        "body": "Red means recording or loss; amber means attention. Neither is used for decoration, branding or emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Slate Label Rule",
+        "body": "Uppercase condensed tracked labels name a field or a column that sits directly with its value (Scene over 01, KANAL over the lane names). They are never used as an eyebrow above a heading or as a decorative section tag.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed Lane Rule",
+        "body": "Nothing pushes lanes during a take: warnings float over the bottom of the lane area, and collapse happens only when idle.",
+        "section": "layout"
+      },
+      {
+        "name": "The Resting Flat Rule",
+        "body": "Nothing that sits in the layout casts a shadow; only an element floating over the lanes may.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give every new channel-scoped element the channel's own colour through `--k`, and nothing else a hue.",
+      "**Do** keep red (#e0483c) for recording, clip, lost signal and errors, and amber (#f0a43a) for hot, low and degraded states.",
+      "**Do** pair every state colour with a shape or texture change: square record core, filled/hollow/struck mark, hatched clip cell.",
+      "**Do** separate regions with 1px Line (#3a3e44) rules on the shared ground rather than boxed panels.",
+      "**Do** set numerals in Barlow Condensed with tabular figures and keep them on the shared dB and column grid.",
+      "**Do** float transient warnings over the lanes so lane positions never change during a take.",
+      "**Do** honour reduced motion: no clap, no blink, zero transitions."
+    ],
+    "donts": [
+      "**Don't** build green-yellow-red LED meters or a black DAW panel; levels are chalk, amber, hatched red.",
+      "**Don't** wrap lanes, devices or slate fields in cards or give resting elements a shadow.",
+      "**Don't** use uppercase tracked condensed labels as eyebrows above headings; they label a field or column.",
+      "**Don't** introduce pure black or pure white; the ground is Slate (#24272b) and type is Chalk (#ecebe6).",
+      "**Don't** use a channel colour for UI chrome, emphasis or status."
+    ]
+  }
+}

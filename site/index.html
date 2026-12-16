@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Chips Sound: every mic, every channel, its own track</title>
+<meta name="description" content="Free, open-source multitrack recorder for macOS. Each channel of every microphone is recorded as its own aligned WAV file." data-i18n-attr="content:meta.desc">
+<meta name="theme-color" content="#1c1e21">
+<meta property="og:title" content="Chips Sound">
+<meta property="og:description" content="Every mic. Every channel. Its own track. Free multitrack recorder for macOS.">
+<meta property="og:image" content="https://chips.papership.digital/shots/record-en.png">
+<meta property="og:url" content="https://chips.papership.digital/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-256.png">
+<link rel="preload" href="fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="band" aria-hidden="true"><i style="--k:#e3cf4f"></i><i style="--k:#3fb6c9"></i><i style="--k:#5fb35a"></i><i style="--k:#c4569f"></i><i style="--k:#5b7fe0"></i></div>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Chips Sound"><img src="icon-256.png" alt="" width="36" height="36"><span>Chips Sound</span></a>
+  <nav aria-label="Sections">
+    <a href="#features" data-i18n="nav.features">Features</a>
+    <a href="#cleanup" data-i18n="nav.cleanup">Cleanup</a>
+    <a href="https://github.com/osmanndmrc/chips-sound" class="gh"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"></div>
+  <a class="nav-dl" href="https://github.com/osmanndmrc/chips-sound/releases/latest" data-i18n="nav.download">Download</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1 data-i18n="hero.title">Every mic. Every channel. Its own track.</h1>
+      <p class="lede" data-i18n="hero.sub"></p>
+      <div class="actions">
+        <a class="rec" href="https://github.com/osmanndmrc/chips-sound/releases/latest"><span class="dot" aria-hidden="true"></span><span data-i18n="cta.download">Download for macOS</span></a>
+        <a class="ghost" href="https://github.com/osmanndmrc/chips-sound"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-i18n="cta.github">Source on GitHub</span></a>
+      </div>
+      <p class="req" data-i18n="cta.req"></p>
+    </div>
+
+    <figure class="path" id="path" aria-labelledby="path-cap">
+      <figcaption id="path-cap" class="cond" data-i18n="path.label">Signal path</figcaption>
+      <div class="pgrid">
+        <button class="dev" data-dev="dji" style="grid-row:1 / span 2">
+          <b data-i18n="path.dji">DJI Mic Mini</b><small data-i18n="path.djiMeta"></small>
+        </button>
+        <svg class="fork" style="grid-row:1 / span 2" viewBox="0 0 40 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 H14 C22 50 22 25 30 25 H40 M14 50 C22 50 22 75 30 75 H40" vector-effect="non-scaling-stroke"/></svg>
+        <div class="lane" data-dev="dji" style="--k:#e3cf4f"><span class="chip"></span><span class="who"><b data-i18n="path.host">Host</b><small>TX1 · L</small></span><canvas data-voice="0"></canvas><span class="file">S01-T03_01_<span data-i18n="path.host">Host</span>.wav</span></div>
+        <div class="lane" data-dev="dji" style="--k:#3fb6c9"><span class="chip"></span><span class="who"><b data-i18n="path.guest">Guest</b><small>TX2 · R</small></span><canvas data-voice="1"></canvas><span class="file">S01-T03_02_<span data-i18n="path.guest">Guest</span>.wav</span></div>
+        <button class="dev" data-dev="mac"><b data-i18n="path.mac">MacBook mic</b><small data-i18n="path.macMeta"></small></button>
+        <svg class="fork" viewBox="0 0 40 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 H40" vector-effect="non-scaling-stroke"/></svg>
+        <div class="lane" data-dev="mac" style="--k:#5fb35a"><span class="chip"></span><span class="who"><b data-i18n="path.room">Room</b><small>48 kHz</small></span><canvas data-voice="2"></canvas><span class="file">S01-T03_03_<span data-i18n="path.room">Room</span>.wav</span></div>
+        <button class="dev" data-dev="pods"><b data-i18n="path.pods">AirPods</b><small data-i18n="path.podsMeta"></small></button>
+        <svg class="fork" viewBox="0 0 40 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 H40" vector-effect="non-scaling-stroke"/></svg>
+        <div class="lane" data-dev="pods" style="--k:#c4569f"><span class="chip"></span><span class="who"><b data-i18n="path.backup">Backup</b><small>24 → 48 kHz</small></span><canvas data-voice="3"></canvas><span class="file">S01-T03_04_<span data-i18n="path.backup">Backup</span>.wav</span></div>
+      </div>
+    </figure>
+  </section>
+
+  <section class="shot">
+    <div class="shot-copy">
+      <h2 data-i18n="shot.title">The whole session on one slate</h2>
+      <p data-i18n="shot.body"></p>
+    </div>
+    <figure class="window">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <img data-shot="record" src="shots/record-en.png" width="1320" height="840" alt="" data-i18n-attr="alt:shot.alt" loading="lazy">
+      <figcaption data-i18n="shot.note"></figcaption>
+    </figure>
+  </section>
+
+  <section class="features" id="features">
+    <h2 data-i18n="feat.title">Built for people who record people</h2>
+    <dl class="spec">
+      <div><dt data-i18n="feat.capture.k"></dt><dd data-i18n="feat.capture.v"></dd></div>
+      <div><dt data-i18n="feat.align.k"></dt><dd data-i18n="feat.align.v"></dd></div>
+      <div><dt data-i18n="feat.out.k"></dt><dd data-i18n="feat.out.v"></dd></div>
+      <div><dt data-i18n="feat.mon.k"></dt><dd data-i18n="feat.mon.v"></dd></div>
+      <div><dt data-i18n="feat.play.k"></dt><dd data-i18n="feat.play.v"></dd></div>
+      <div><dt data-i18n="feat.long.k"></dt><dd data-i18n="feat.long.v"></dd></div>
+    </dl>
+  </section>
+
+  <section class="cleanup" id="cleanup">
+    <div class="clean-copy">
+      <h2 data-i18n="clean.title">Cleanup that keeps the original</h2>
+      <p data-i18n="clean.body"></p>
+      <dl class="fx-list">
+        <div><dt><span class="fx" data-i18n="clean.denoise.k"></span></dt><dd data-i18n="clean.denoise.v"></dd></div>
+        <div><dt><span class="fx" data-i18n="clean.clarify.k"></span></dt><dd data-i18n="clean.clarify.v"></dd></div>
+        <div><dt><span class="fx" data-i18n="clean.level.k"></span></dt><dd data-i18n="clean.level.v"></dd></div>
+        <div><dt><span class="fx" data-i18n="clean.gate.k"></span></dt><dd data-i18n="clean.gate.v"></dd></div>
+      </dl>
+    </div>
+    <figure class="ab">
+      <div class="ab-head">
+        <span class="cond" data-i18n="clean.toggle">Hear the difference</span>
+        <span class="seg" role="group" aria-label="Raw or clean">
+          <button data-ab="raw" aria-pressed="false" data-i18n="clean.raw">Raw</button>
+          <button data-ab="clean" aria-pressed="true" data-i18n="clean.clean">Clean</button>
+        </span>
+      </div>
+      <div class="ab-lane" style="--k:#e3cf4f"><span class="who"><b data-i18n="path.host">Host</b></span><canvas id="ab-a"></canvas></div>
+      <div class="ab-lane" style="--k:#3fb6c9"><span class="who"><b data-i18n="path.guest">Guest</b></span><canvas id="ab-b"></canvas></div>
+      <figcaption data-i18n="clean.demo"></figcaption>
+    </figure>
+  </section>
+
+  <section class="playback">
+    <div class="shot-copy">
+      <h2 data-i18n="play.title">Listen back, speaker by speaker</h2>
+      <p data-i18n="play.body"></p>
+    </div>
+    <figure class="window">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <img data-shot="play" src="shots/play-en.png" width="1320" height="840" alt="" data-i18n-attr="alt:play.alt" loading="lazy">
+      <figcaption data-i18n="shot.note"></figcaption>
+    </figure>
+  </section>
+
+  <section class="files">
+    <div>
+      <h2 data-i18n="files.title">Files you can hand to any editor</h2>
+      <p data-i18n="files.body"></p>
+    </div>
+    <pre class="tree" aria-label="Output folder"><span class="d">~/Music/Chips Sound/Episode 14/S01-T03/</span>
+  <span class="f" style="--k:#e3cf4f">S01-T03_01_Host.wav</span>
+  <span class="f" style="--k:#3fb6c9">S01-T03_02_Guest.wav</span>
+  <span class="f" style="--k:#5fb35a">S01-T03_03_Room.wav</span>
+  <span class="f" style="--k:#c4569f">S01-T03_04_Backup.wav</span>
+  <span class="f" style="--k:#e3cf4f">S01-T03_01_Host_clean.wav</span>      <span class="c" data-i18n="files.cleaned">cleaned copy</span>
+  <span class="m">S01-T03_multitrack.wav</span>         <span class="c" data-i18n="files.multi">4 channels</span>
+  <span class="m">S01-T03_mix.wav</span>                <span class="c" data-i18n="files.mix">stereo mix</span>
+  <span class="m">markers.csv</span>
+  <span class="m">take.json</span></pre>
+  </section>
+
+  <section class="dji">
+    <div class="rx" aria-hidden="true">
+      <div class="rx-body"><span class="led"></span><span class="btn"></span></div>
+      <div class="rx-out"><span style="--k:#e3cf4f">TX1 → L</span><span style="--k:#3fb6c9">TX2 → R</span></div>
+    </div>
+    <div>
+      <h2 data-i18n="dji.title">Two DJI transmitters, two tracks</h2>
+      <p data-i18n="dji.body"></p>
+      <ol class="steps">
+        <li data-i18n="dji.step1"></li>
+        <li data-i18n="dji.step2"></li>
+        <li data-i18n="dji.step3"></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="open">
+    <div>
+      <h2 data-i18n="open.title">Open source, in your language</h2>
+      <p data-i18n="open.body"></p>
+      <p class="links">
+        <a href="https://github.com/osmanndmrc/chips-sound/blob/main/CONTRIBUTING.md" data-i18n="open.translate">Add a translation</a>
+        <a href="https://github.com/osmanndmrc/chips-sound/issues" data-i18n="open.issues">Report a problem</a>
+      </p>
+    </div>
+    <pre class="tree" aria-label="src/locales"><span class="d">src/locales/</span>
+  <span class="m">en.json</span>        <span class="c">English</span>
+  <span class="m">tr.json</span>        <span class="c">Türkçe</span>
+  <span class="m new">de.json</span>        <span class="c" data-i18n="open.yours">yours next</span>
+<span class="d">{</span>
+  <span class="k">"_meta"</span>: { <span class="k">"nativeName"</span>: <span class="s">"Deutsch"</span> },
+  <span class="k">"slate"</span>: {
+    <span class="k">"scene"</span>: <span class="s">"Szene"</span>,
+  <span class="c">…</span>
+<span class="d">}</span></pre>
+  </section>
+
+  <section class="dl" id="download">
+    <img src="icon-256.png" alt="" width="128" height="128">
+    <h2 data-i18n="dl.title">Start your next take</h2>
+    <p data-i18n="dl.body"></p>
+    <a class="rec big" href="https://github.com/osmanndmrc/chips-sound/releases/latest"><span class="dot" aria-hidden="true"></span><span data-i18n="cta.download">Download for macOS</span></a>
+    <p class="req" data-i18n="cta.req"></p>
+    <p class="first" data-i18n="dl.first"></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <span><span data-i18n="foot.by">Made by</span> <a href="https://osmandemirci.com.tr">Osman Demirci</a> <span data-i18n="foot.with">with</span></span>
+  <a class="ps" href="https://www.papership.digital" aria-label="PaperShip Digital"><svg width="968" height="132" role="img" aria-hidden="true" focusable="false" viewBox="0 0 968 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M68.499 65.9757C68.499 85.9249 55.6066 99.0939 36.854 99.0939C21.4873 99.0939 13.6738 91.4011 13.6738 86.1856V85.0122L12.3715 84.8818V130.387H0V65.1934C0 44.853 13.6738 31.2928 34.2495 31.2928C54.9555 31.2928 68.499 44.853 68.499 65.9757ZM56.1275 65.1934C56.1275 51.8939 47.2722 42.8972 34.2495 42.8972C20.8362 42.8972 12.3715 51.5028 12.3715 65.1934C12.3715 78.3624 18.4921 87.4895 34.6402 87.4895C48.0535 87.4895 56.1275 78.884 56.1275 65.1934Z" fill="currentColor"/>
+<path d="M78.848 65.9757C78.848 44.853 92.3915 31.2928 113.097 31.2928C133.673 31.2928 147.347 44.853 147.347 65.1934V97.7901H134.976V84.8818L133.673 85.0122V86.1856C133.673 91.4011 125.86 99.0939 110.493 99.0939C91.7404 99.0939 78.848 85.9249 78.848 65.9757ZM91.2195 65.1934C91.2195 78.884 99.2935 87.4895 112.707 87.4895C128.855 87.4895 134.845 78.3624 134.845 65.1934C134.845 51.5028 126.511 42.8972 113.097 42.8972C99.9446 42.8972 91.2195 51.8939 91.2195 65.1934Z" fill="currentColor"/>
+<path d="M226.704 65.9757C226.704 85.9249 213.811 99.0939 195.059 99.0939C179.692 99.0939 171.878 91.4011 171.878 86.1856V85.0122L170.576 84.8818V130.387H158.205V65.1934C158.205 44.853 171.878 31.2928 192.454 31.2928C213.16 31.2928 226.704 44.853 226.704 65.9757ZM214.332 65.1934C214.332 51.8939 205.477 42.8972 192.454 42.8972C179.041 42.8972 170.576 51.5028 170.576 65.1934C170.576 78.3624 176.697 87.4895 192.845 87.4895C206.258 87.4895 214.332 78.884 214.332 65.1934Z" fill="currentColor"/>
+<path d="M304.249 66.6276H249.424C249.685 79.0144 258.279 87.7503 271.563 87.7503C282.111 87.7503 289.273 82.0133 291.617 73.147H304.249C301.384 89.4453 289.273 99.0939 271.302 99.0939C250.726 99.0939 237.053 85.5337 237.053 65.1934C237.053 44.853 250.726 31.2928 271.302 31.2928C290.966 31.2928 304.38 43.2884 304.249 62.9768V66.6276ZM250.336 57.1094H291.357C289.404 47.5912 282.111 41.8541 271.432 41.8541C260.754 41.8541 252.94 48.2431 250.336 57.1094Z" fill="currentColor"/>
+<path d="M327.382 64.2807V97.7901H315.01V65.8453C315.01 44.7227 328.424 31.5536 349.13 31.5536V43.5492C336.107 43.5492 327.382 51.5028 327.382 64.2807Z" fill="currentColor"/>
+<path d="M358.371 50.3293C358.371 37.421 368.528 31.1624 387.932 31.1624C397.569 31.1624 405.252 32.2055 412.284 34.8133V46.4177C407.726 44.7227 398.09 41.8541 386.63 41.8541C375.951 41.8541 370.742 44.4619 370.742 49.4166C370.742 62.5856 415.019 55.284 415.019 78.7536C415.019 91.5315 404.992 99.2243 385.458 99.2243C375.821 99.2243 368.138 98.1812 361.105 95.5735V83.9691C365.663 85.6641 375.43 88.5326 386.76 88.5326C397.439 88.5326 402.517 84.621 402.517 79.6663C402.517 66.6276 358.371 73.7989 358.371 50.3293Z" fill="currentColor"/>
+<path d="M437.387 64.1503V97.7901H425.016V0H437.387V46.4177H438.69C438.69 39.3768 446.243 31.2928 460.958 31.2928C479.32 31.2928 489.999 43.158 489.999 61.4122V97.7901H477.497V61.8033C477.497 49.8077 470.725 42.8972 458.875 42.8972C444.81 42.8972 437.387 52.0243 437.387 64.1503Z" fill="currentColor"/>
+<path d="M500.812 12.3867C500.812 8.08398 503.807 5.21547 508.235 5.21547C512.793 5.21547 515.788 8.08398 515.788 12.3867C515.788 16.6895 512.793 19.558 508.235 19.558C503.807 19.558 500.812 16.6895 500.812 12.3867ZM502.114 97.7901V32.5967H514.486V97.7901H502.114Z" fill="currentColor"/>
+<path d="M595 65.9757C595 85.9249 582.108 99.0939 563.355 99.0939C547.988 99.0939 540.175 91.4011 540.175 86.1856V85.0122L538.872 84.8818V130.387H526.501V65.1934C526.501 44.853 540.175 31.2928 560.75 31.2928C581.456 31.2928 595 44.853 595 65.9757ZM582.628 65.1934C582.628 51.8939 573.773 42.8972 560.75 42.8972C547.337 42.8972 538.872 51.5028 538.872 65.1934C538.872 78.3624 544.993 87.4895 561.141 87.4895C574.554 87.4895 582.628 78.884 582.628 65.1934Z" fill="currentColor"/>
+<path d="M622 64.2807C622 44.4619 634.892 31.2928 653.645 31.2928C669.012 31.2928 676.825 38.8552 676.825 44.2011V45.3746H678.128V0H690.499V65.1934C690.499 85.5337 676.825 99.0939 656.25 99.0939C635.544 99.0939 622 85.5337 622 64.2807ZM634.371 65.1934C634.371 78.4928 643.097 87.4895 656.25 87.4895C669.663 87.4895 677.997 78.884 677.997 65.1934C677.997 51.8939 672.007 42.8972 655.859 42.8972C642.446 42.8972 634.371 51.3724 634.371 65.1934Z" fill="#F72585"/>
+<path d="M701.357 12.3867C701.357 8.08397 704.352 5.21547 708.78 5.21547C713.337 5.21547 716.333 8.08397 716.333 12.3867C716.333 16.6895 713.337 19.558 708.78 19.558C704.352 19.558 701.357 16.6895 701.357 12.3867ZM702.659 97.7901V32.5967H715.03V97.7901H702.659Z" fill="#F72585"/>
+<path d="M778.882 26.0773C778.882 21.5138 782.138 18.3845 787.217 18.3845C792.295 18.3845 795.681 21.5138 795.681 26.0773C795.681 30.7713 792.295 33.7702 787.217 33.7702C782.138 33.7702 778.882 30.7713 778.882 26.0773ZM726.791 61.2818C726.791 43.2884 739.684 31.2928 759.088 31.2928C778.491 31.2928 791.384 43.2884 791.384 60.4994C791.384 77.1889 781.487 84.7514 774.585 84.7514V85.9249C781.877 85.9249 792.035 90.358 792.035 104.049C792.035 121.39 779.794 131.691 759.739 131.691C739.033 131.691 727.443 120.608 727.443 101.05H739.814C739.814 113.567 746.716 120.086 759.739 120.086C772.631 120.086 779.663 114.349 779.663 103.527C779.663 91.2707 766.641 91.2707 759.088 91.2707C739.684 91.2707 726.791 79.2751 726.791 61.2818ZM739.163 61.2818C739.163 72.495 746.846 79.6663 759.088 79.6663C771.85 79.6663 779.012 74.5812 779.012 61.2818C779.012 49.8077 771.329 42.8972 759.088 42.8972C746.846 42.8972 739.163 49.9381 739.163 61.2818Z" fill="#F72585"/>
+<path d="M806.402 12.3867C806.402 8.08397 809.398 5.21547 813.825 5.21547C818.383 5.21547 821.379 8.08397 821.379 12.3867C821.379 16.6895 818.383 19.558 813.825 19.558C809.398 19.558 806.402 16.6895 806.402 12.3867ZM807.705 97.7901V32.5967H820.076V97.7901H807.705Z" fill="#F72585"/>
+<path d="M868.815 97.7901C842.51 97.7901 832.092 86.7072 832.092 61.9337V19.0365H844.463V33.379H868.815V44.4619H844.463V63.7591C844.463 79.7967 850.454 85.9249 868.815 85.9249V97.7901Z" fill="#F72585"/>
+<path d="M875.458 65.9757C875.458 44.853 889.002 31.2928 909.708 31.2928C930.283 31.2928 943.957 44.853 943.957 65.1934V97.7901H931.586V84.8818L930.283 85.0122V86.1856C930.283 91.4011 922.47 99.0939 907.103 99.0939C888.35 99.0939 875.458 85.9249 875.458 65.9757ZM887.83 65.1934C887.83 78.884 895.904 87.4895 909.317 87.4895C925.465 87.4895 931.455 78.3624 931.455 65.1934C931.455 51.5028 923.121 42.8972 909.708 42.8972C896.555 42.8972 887.83 51.8939 887.83 65.1934Z" fill="#F72585"/>
+<path d="M954.815 97.7901V0H967.186V97.7901H954.815Z" fill="#F72585"/>
+</svg></a>
+  <span class="grow"></span>
+  <a href="https://github.com/osmanndmrc/chips-sound">github.com/osmanndmrc/chips-sound</a>
+  <a href="https://github.com/osmanndmrc/chips-sound/blob/main/LICENSE" data-i18n="foot.license">Apache-2.0 licensed</a>
+</footer>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

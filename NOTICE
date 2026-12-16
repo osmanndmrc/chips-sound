@@ -1,0 +1,7 @@
+Chips Sound
+Copyright 2026 Osman Demirci · PaperShip Digital
+
+This product includes software developed by Osman Demirci (https://osmandemirci.com.tr)
+and PaperShip Digital (https://www.papership.digital).
+
+Noise reduction uses nnnoiseless, a Rust port of RNNoise (BSD-3-Clause).

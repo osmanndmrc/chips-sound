@@ -1,0 +1,282 @@
+{
+  "_meta": {
+    "name": "Turkish",
+    "nativeName": "Türkçe",
+    "authors": [
+      "Osman Demirci"
+    ]
+  },
+  "app": {
+    "name": "Chips Sound",
+    "tagline": "Her mikrofonun her kanalı, ayrı bir iz olarak."
+  },
+  "slate": {
+    "session": "Oturum",
+    "defaultSession": "Oturum 1",
+    "sessionFallback": "Oturum",
+    "scene": "Scene",
+    "take": "Take",
+    "sceneDec": "Scene azalt",
+    "sceneInc": "Scene artır",
+    "takeDec": "Take azalt",
+    "takeInc": "Take artır",
+    "duration": "Süre",
+    "live": "Kayıtta",
+    "liveMarks": {
+      "other": "Kayıtta · {n} işaret"
+    },
+    "liveLast": {
+      "other": "Kayıtta · {n} işaret · son {time}"
+    },
+    "ready": {
+      "other": "{rate} kHz · 24-bit · {n} kanal kayda hazır"
+    },
+    "leftHM": "{h} sa {m} dk kaldı",
+    "leftM": "{m} dk kaldı",
+    "leftMax": "99+ sa kaldı",
+    "marker": "İşaret",
+    "markerTitle": "Tüm kanallara işaret koy",
+    "recStart": "Kaydı başlat",
+    "recStop": "Kaydı durdur",
+    "recTitle": "Kaydet",
+    "stopTitle": "Durdur"
+  },
+  "marker": {
+    "label": "İşaret {n}"
+  },
+  "tabs": {
+    "aria": "Görünüm",
+    "record": "Kayıt",
+    "play": "Dinle",
+    "settings": "Ayarlar"
+  },
+  "rail": {
+    "inputs": {
+      "other": "Girişler · {n} cihaz"
+    },
+    "rescan": "Cihazları yeniden tara",
+    "rescanShort": "Yeniden tara",
+    "ariaInputs": "Giriş cihazları",
+    "ariaTakes": "Kayıtlar",
+    "ariaSettings": "Ayar bölümleri"
+  },
+  "device": {
+    "kind": {
+      "usb": "USB",
+      "builtin": "Dahili",
+      "bluetooth": "Bluetooth",
+      "virtual": "Sanal",
+      "other": "Diğer"
+    },
+    "micWord": "Mikrofonu",
+    "receiver": "Alıcı {x}",
+    "channel": "Kanal {n}",
+    "meta": {
+      "other": "{kind} · {rate} · {n} kanal"
+    },
+    "default": " · varsayılan",
+    "turnOn": "{name} cihazını aç",
+    "turnOff": "{name} cihazını kapat",
+    "armed": "{name}: kayda hazır",
+    "unarmed": "{name}: kayıt dışı",
+    "locked": "Kayıt sırasında değiştirilemez",
+    "khz": "{rate} kHz",
+    "hz": "{rate} Hz"
+  },
+  "names": {
+    "speaker": "Konuşmacı {n}",
+    "room": "Oda mikrofonu",
+    "backup": "Yedek",
+    "channel": "Kanal"
+  },
+  "fx": {
+    "denoise": "Gürültü",
+    "denoiseTitle": "Gürültü azaltma: fan, klima, uğultu gibi sabit dip sesi siler (48 kHz)",
+    "clarify": "Netlik",
+    "clarifyTitle": "Netleştirme: uğultuyu keser, sesi öne çıkarır, hafif kompresör",
+    "level": "Seviye",
+    "levelTitle": "Seviye eşitleme: kayıt bitince bu kanalı -16 LUFS'a getirir",
+    "gate": "Kapı",
+    "gateTitle": "Konuşmayan kanalı kıs: bu kişi konuşmazken sızan sesi ve boşluğu kısar",
+    "denoise48": "Gürültü azaltma 48 kHz ister; bu cihaz {rate} kHz"
+  },
+  "hint": {
+    "monoLead": "Alıcı mono modunda: iki verici karışıp iki kanala da aynı ses geliyor, ayrı kayıt olmaz.",
+    "monoDjiMini": "<b>DJI Mic Mini:</b> alıcıdaki eşleştirme tuşuna iki kez bas; ışık camgöbeğine dönünce stereodasın (yeşil = mono). Ya da DJI Mimo › kayıt modu › S. “Ms” seçme, o da karışık kaydeder.",
+    "monoDji": "DJI Mimo uygulamasından kayıt modunu Stereo (S) yap.",
+    "monoGeneric": "Alıcının ayarlarından stereo / ayrı kanal moduna geç.",
+    "btOn": "Bu mikrofon açıkken AirPods sesi telefon kalitesine düşer ve kayıt {rate} olur. Yedek kanal olarak kullan.",
+    "btOff": "Açınca kulaklık sesi telefon kalitesine düşer."
+  },
+  "lanes": {
+    "noMicTitle": "Mikrofon yok",
+    "noMicBody": "Bir mikrofon ya da DJI alıcısı tak; iki saniye içinde burada görünür. Görünmüyorsa Sistem Ayarları › Gizlilik ve Güvenlik › Mikrofon'dan Chips Sound'a izin ver.",
+    "noInputTitle": "Hiçbir giriş açık değil",
+    "noInputBody": "Soldan bir cihazı aç. İçindeki her kanal burada ayrı bir şerit olur ve ayrı bir dosyaya kaydedilir.",
+    "colChannel": "Kanal",
+    "colGain": "Kazanç · Temizlik",
+    "colWave": "Dalga formu · son 30 sn",
+    "nameAria": "Kanal adı ({src})",
+    "listenAria": "{name} kanalını kulaklıktan dinle",
+    "listenTitle": "Kulaklıktan dinle",
+    "add": "Kayda ekle",
+    "gainAria": "{name} kazanç",
+    "cleanAria": "{name} temizlik",
+    "noSignal": "Sinyal yok · verici kapalı ya da menzil dışında",
+    "levelAria": "{name} seviye",
+    "rms": "rms",
+    "peak": "tepe",
+    "clipReset": "Sıfırlamak için tıkla",
+    "lost": "Sinyal yok"
+  },
+  "monitor": {
+    "aria": "Dinleme",
+    "raw": "Ham",
+    "clean": "Temiz",
+    "toggle": "Ham / Temiz arasında geç",
+    "stop": "Dinlemeyi durdur",
+    "stopShort": "Durdur",
+    "speakers": "Dinleme <b>{output}</b> üzerinden çalıyor: açık mikrofonlar hoparlörü duyup geri besleme (ıslık) yapar. Kulaklık tak.",
+    "failed": "Dinleme açılamadı: {err}"
+  },
+  "foot": {
+    "folderTitle": "Kayıt klasörünü değiştir: {path}",
+    "perChannel": "Kanal başına WAV",
+    "multichannel": "Çok kanallı WAV",
+    "mixdown": "Stereo miks",
+    "cleanCopies": "Temiz kopya",
+    "cleanCopiesTitle": "Kayıt bitince her kanalın yanına temizlenmiş bir dosya çıkar; ham kayıt korunur",
+    "rateAria": "Oturum örnekleme hızı",
+    "demo": "Demo motoru",
+    "demoTitle": "Tarayıcıda çalışıyor; sesler sentetik"
+  },
+  "keys": {
+    "space": "Boşluk",
+    "record": "kayıt",
+    "marker": "işaret",
+    "arm": "kanal aç/kapa",
+    "play": "oynat",
+    "seek": "5 sn",
+    "rawClean": "ham/temiz",
+    "mute": "sustur"
+  },
+  "notice": {
+    "close": "Kapat",
+    "stopFailed": "Kayıt durdurulamadı: {err}",
+    "saving": "<b>{take}</b> kaydediliyor: kanallar hizalanıyor…",
+    "noArmed": "Kayda hazır kanal yok. Soldan bir kanalın kutusunu işaretle.",
+    "startFailed": "Kayıt başlatılamadı: {err}",
+    "saved": {
+      "other": "<b>{name}</b> kaydedildi · {dur} · {n} dosya"
+    },
+    "reveal": "Finder'da göster",
+    "takeFailed": "Take kaydedilemedi: {err}. Ham kanal dosyaları take klasöründeki tracks/ altında duruyor.",
+    "silentAll": "Hiçbir girişten ses gelmiyor. Mikrofon iznini kontrol et: Sistem Ayarları › Gizlilik ve Güvenlik › Mikrofon.",
+    "overrun": {
+      "other": "Disk yetişemiyor: {n} blok ses kaybedildi. Daha hızlı bir diske kaydet ya da kanal sayısını azalt."
+    },
+    "disconnected": "<b>{names}</b> bağlantısı koptu. Bu cihazın kanalları kopma anına kadar kaydedildi.",
+    "connected": "<b>{names}</b> bağlandı.",
+    "connectedNext": "<b>{names}</b> bağlandı. Bir sonraki take'te kayda katılır.",
+    "removed": "<b>{names}</b> çıkarıldı.",
+    "oneFormat": "En az bir çıktı biçimi seçili olmalı; kanal başına WAV açık bırakıldı.",
+    "bootFailed": "Başlatılamadı"
+  },
+  "backend": {
+    "drift": "{device}: ölçülen hız beklenenden çok farklı ({ppm} ppm), nominal hız kullanıldı",
+    "silentTrack": "{name} ({device}) hiç ses vermedi",
+    "denoiseRate": "Gürültü azaltma yalnızca 48 kHz oturumda çalışır; bu take {rate} kHz, atlandı",
+    "joinNextTake": "Kayıt sürerken açılan cihaz bir sonraki take'te katılır"
+  },
+  "player": {
+    "loading": "Kayıtlar okunuyor…",
+    "none": "Henüz kayıt yok. Kaydettiğin her take burada listelenir.<br><br>Klasör: {dir}",
+    "group": {
+      "other": "{session} · {n} take"
+    },
+    "channels": {
+      "other": "{n} kanal"
+    },
+    "cleanBadge": "temiz",
+    "markers": {
+      "other": "{n} işaret"
+    },
+    "pickTitle": "Bir take seç",
+    "pickBody": "Soldaki listeden bir kaydı aç. Her kanal ayrı bir şerit olarak gelir; tek tek susturup solo dinleyebilir, ham ve temiz hâli arasında geçiş yapabilirsin.",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "version": "Sürüm",
+    "noRaw": "Ham kanal dosyaları kaydedilmemiş",
+    "noClean": "Bu take temizlenmemiş",
+    "colChannel": "Kanal",
+    "colListen": "Dinleme",
+    "rawFallback": " · temiz yok, ham çalıyor",
+    "mute": "Sustur ({n})",
+    "muteAria": "{name} sustur",
+    "soloAria": "{name} solo",
+    "volAria": "{name} ses",
+    "openFailed": "{take} açılamadı: {err}",
+    "missing": "{take} açılamadı: bazı kanal dosyaları eksik."
+  },
+  "demo": {
+    "output": "Demo çıkışı",
+    "session": "Bölüm 14"
+  },
+  "settings": {
+    "general": "Genel",
+    "appearance": "Görünüm",
+    "language": "Dil",
+    "updates": "Güncellemeler",
+    "about": "Hakkında",
+    "folder": "Kayıt klasörü",
+    "folderHint": "Her take kendi klasörüne kaydedilir: klasör › oturum › S01-T01.",
+    "change": "Değiştir…",
+    "rate": "Örnekleme hızı",
+    "rateHint": "48 kHz video ve DJI alıcılarıyla aynıdır. Gürültü azaltma yalnızca 48 kHz'te çalışır.",
+    "formats": "Her take'te yazılan dosyalar",
+    "cleanCopies": "Temiz kopya yaz",
+    "cleanCopiesHint": "Kayıt bitince her kanalın yanına, şeridinde seçili temizlikle işlenmiş bir dosya yazılır. Ham kayıt her zaman korunur.",
+    "reset": "Ayarları sıfırla",
+    "resetHint": "Cihaz adlarını, renkleri, temizlik seçimlerini ve scene/take sayacını unutur. Kayıtlara dokunmaz.",
+    "resetBtn": "Sıfırla",
+    "resetConfirm": "Sıfırlamak için tekrar tıkla",
+    "theme": "Renk teması",
+    "themeDark": "Klaket",
+    "themeDarkHint": "Koyu; loş oda ve uzun kayıtlar için",
+    "themeLight": "Gün ışığı",
+    "themeLightHint": "Açık; aydınlık oda ve dış çekim için",
+    "themeSystem": "macOS'a uy",
+    "themeSystemHint": "Sistem görünümünü izler",
+    "langTitle": "Arayüz dili",
+    "langHint": "Çeviriler, herkesin ekleyip düzeltebildiği düz JSON dosyalarıdır.",
+    "coverage": "%{pct} çevrildi",
+    "by": "Çeviren: {names}",
+    "langHelp": "Kendi dilini GitHub'da ekle",
+    "version": "Sürüm {v}",
+    "autoUpdate": "Açılışta güncellemeleri denetle",
+    "autoUpdateHint": "Yalnızca GitHub'a daha yeni sürüm olup olmadığını sorar. Sen tıklamadan hiçbir şey kurulmaz.",
+    "check": "Şimdi denetle",
+    "checking": "Denetleniyor…",
+    "upToDate": "En güncel sürümdesin.",
+    "available": "{v} sürümü hazır.",
+    "notes": "Yenilikler",
+    "install": "İndir ve kur",
+    "downloading": "İndiriliyor… %{pct}",
+    "downloadingNoPct": "İndiriliyor…",
+    "ready": "Güncelleme kuruldu. Kullanmak için yeniden başlat.",
+    "restart": "Yeniden başlat",
+    "finishTake": "Yeniden başlatmadan önce kaydı bitir.",
+    "checkFailed": "Güncellemeler denetlenemedi: {err}",
+    "installFailed": "Güncelleme başarısız: {err}",
+    "demoUpdates": "Güncellemeler kurulu uygulamada çalışır.",
+    "updateNotice": "Chips Sound {v} hazır.",
+    "updateNoticeAction": "Güncellemeye bak",
+    "madeBy": "Yapımcı",
+    "studio": "Stüdyo",
+    "source": "Kaynak kod",
+    "issue": "Sorun bildir",
+    "license": "Lisans",
+    "licenseText": "Apache Lisansı 2.0: kullanmak, değiştirmek ve paylaşmak serbest.",
+    "website": "Web sitesi"
+  }
+}

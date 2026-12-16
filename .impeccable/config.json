@@ -1,0 +1,29 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "site/site.css"
+        ],
+        "createdAt": "2026-12-16T23:12:32.438Z",
+        "reason": "Clapstick band is the product signature shared with the app header (DESIGN.md Clapstick Band component)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sf mono",
+        "createdAt": "2026-12-16T23:12:32.456Z",
+        "reason": "Monospace only for literal file paths and JSON in code blocks"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "#d5c7ff",
+        "createdAt": "2026-12-16T23:12:32.477Z",
+        "reason": "PaperShip Digital logo brand colour in footer credit"
+      }
+    ]
+  }
+}

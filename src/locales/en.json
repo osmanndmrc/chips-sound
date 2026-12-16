@@ -1,0 +1,292 @@
+{
+  "_meta": {
+    "name": "English",
+    "nativeName": "English",
+    "authors": [
+      "Osman Demirci"
+    ]
+  },
+  "app": {
+    "name": "Chips Sound",
+    "tagline": "Every channel of every microphone, on its own track."
+  },
+  "slate": {
+    "session": "Session",
+    "defaultSession": "Session 1",
+    "sessionFallback": "Session",
+    "scene": "Scene",
+    "take": "Take",
+    "sceneDec": "Previous scene",
+    "sceneInc": "Next scene",
+    "takeDec": "Previous take",
+    "takeInc": "Next take",
+    "duration": "Duration",
+    "live": "Recording",
+    "liveMarks": {
+      "one": "Recording · {n} marker",
+      "other": "Recording · {n} markers"
+    },
+    "liveLast": {
+      "one": "Recording · {n} marker · last {time}",
+      "other": "Recording · {n} markers · last {time}"
+    },
+    "ready": {
+      "one": "{rate} kHz · 24-bit · {n} channel ready",
+      "other": "{rate} kHz · 24-bit · {n} channels ready"
+    },
+    "leftHM": "{h} h {m} min left",
+    "leftM": "{m} min left",
+    "leftMax": "99+ h left",
+    "marker": "Marker",
+    "markerTitle": "Place a marker on every channel",
+    "recStart": "Start recording",
+    "recStop": "Stop recording",
+    "recTitle": "Record",
+    "stopTitle": "Stop"
+  },
+  "marker": {
+    "label": "Marker {n}"
+  },
+  "tabs": {
+    "aria": "View",
+    "record": "Record",
+    "play": "Listen",
+    "settings": "Settings"
+  },
+  "rail": {
+    "inputs": {
+      "one": "Inputs · {n} device",
+      "other": "Inputs · {n} devices"
+    },
+    "rescan": "Rescan devices",
+    "rescanShort": "Rescan",
+    "ariaInputs": "Input devices",
+    "ariaTakes": "Recordings",
+    "ariaSettings": "Settings sections"
+  },
+  "device": {
+    "kind": {
+      "usb": "USB",
+      "builtin": "Built-in",
+      "bluetooth": "Bluetooth",
+      "virtual": "Virtual",
+      "other": "Other"
+    },
+    "micWord": "Microphone",
+    "receiver": "Receiver {x}",
+    "channel": "Channel {n}",
+    "meta": {
+      "one": "{kind} · {rate} · {n} channel",
+      "other": "{kind} · {rate} · {n} channels"
+    },
+    "default": " · default",
+    "turnOn": "Turn on {name}",
+    "turnOff": "Turn off {name}",
+    "armed": "{name}: ready to record",
+    "unarmed": "{name}: not recording",
+    "locked": "Can't be changed while recording",
+    "khz": "{rate} kHz",
+    "hz": "{rate} Hz"
+  },
+  "names": {
+    "speaker": "Speaker {n}",
+    "room": "Room mic",
+    "backup": "Backup",
+    "channel": "Channel"
+  },
+  "fx": {
+    "denoise": "Denoise",
+    "denoiseTitle": "Noise reduction: removes steady background noise like fans, air conditioning and hum (48 kHz)",
+    "clarify": "Clarity",
+    "clarifyTitle": "Clarity: cuts rumble, brings the voice forward, light compression",
+    "level": "Level",
+    "levelTitle": "Loudness: brings this channel to -16 LUFS once the take is over",
+    "gate": "Gate",
+    "gateTitle": "Gate: while this person isn't talking, lowers bleed from others and room noise",
+    "denoise48": "Noise reduction needs 48 kHz; this device runs at {rate} kHz"
+  },
+  "hint": {
+    "monoLead": "The receiver is in mono mode: both transmitters are mixed into both channels, so they can't be recorded separately.",
+    "monoDjiMini": "<b>DJI Mic Mini:</b> press the pairing button on the receiver twice; when the light turns cyan you're in stereo (green = mono). Or in DJI Mimo › recording mode › S. Don't pick “Ms”, it records mixed too.",
+    "monoDji": "Switch the recording mode to Stereo (S) in the DJI Mimo app.",
+    "monoGeneric": "Switch the receiver to stereo / split-channel mode in its settings.",
+    "btOn": "While this mic is on, AirPods audio drops to phone quality and records at {rate}. Use it as a backup channel.",
+    "btOff": "Turning it on drops headphone audio to phone quality."
+  },
+  "lanes": {
+    "noMicTitle": "No microphone",
+    "noMicBody": "Plug in a microphone or a DJI receiver; it shows up here within two seconds. If it doesn't, allow Chips Sound in System Settings › Privacy & Security › Microphone.",
+    "noInputTitle": "No input is on",
+    "noInputBody": "Turn on a device on the left. Each of its channels becomes its own lane here and is saved to its own file.",
+    "colChannel": "Channel",
+    "colGain": "Gain · Cleanup",
+    "colWave": "Waveform · last 30 s",
+    "nameAria": "Channel name ({src})",
+    "listenAria": "Listen to {name} on headphones",
+    "listenTitle": "Listen on headphones",
+    "add": "Add to take",
+    "gainAria": "{name} gain",
+    "cleanAria": "{name} cleanup",
+    "noSignal": "No signal · transmitter off or out of range",
+    "levelAria": "{name} level",
+    "rms": "rms",
+    "peak": "peak",
+    "clipReset": "Click to reset",
+    "lost": "No signal"
+  },
+  "monitor": {
+    "aria": "Monitoring",
+    "raw": "Raw",
+    "clean": "Clean",
+    "toggle": "Switch between raw and clean",
+    "stop": "Stop monitoring",
+    "stopShort": "Stop",
+    "speakers": "Monitoring plays through <b>{output}</b>: open mics will hear the speakers and feed back. Plug in headphones.",
+    "failed": "Couldn't start monitoring: {err}"
+  },
+  "foot": {
+    "folderTitle": "Change recording folder: {path}",
+    "perChannel": "WAV per channel",
+    "multichannel": "Multichannel WAV",
+    "mixdown": "Stereo mix",
+    "cleanCopies": "Clean copy",
+    "cleanCopiesTitle": "After each take, write a cleaned file next to every channel; the raw recording is kept",
+    "rateAria": "Session sample rate",
+    "demo": "Demo engine",
+    "demoTitle": "Running in a browser; sounds are synthetic"
+  },
+  "keys": {
+    "space": "Space",
+    "record": "record",
+    "marker": "marker",
+    "arm": "arm channel",
+    "play": "play",
+    "seek": "5 s",
+    "rawClean": "raw/clean",
+    "mute": "mute"
+  },
+  "notice": {
+    "close": "Close",
+    "stopFailed": "Couldn't stop recording: {err}",
+    "saving": "<b>{take}</b> saving: aligning channels…",
+    "noArmed": "No channel is ready to record. Tick a channel's box on the left.",
+    "startFailed": "Couldn't start recording: {err}",
+    "saved": {
+      "one": "<b>{name}</b> saved · {dur} · {n} file",
+      "other": "<b>{name}</b> saved · {dur} · {n} files"
+    },
+    "reveal": "Show in Finder",
+    "takeFailed": "The take couldn't be saved: {err}. The raw channel files are in the take folder under tracks/.",
+    "silentAll": "No input is giving any sound. Check microphone permission: System Settings › Privacy & Security › Microphone.",
+    "overrun": {
+      "one": "The disk can't keep up: {n} block of audio was lost. Record to a faster disk or use fewer channels.",
+      "other": "The disk can't keep up: {n} blocks of audio were lost. Record to a faster disk or use fewer channels."
+    },
+    "disconnected": "<b>{names}</b> disconnected. Its channels were recorded up to that moment.",
+    "connected": "<b>{names}</b> connected.",
+    "connectedNext": "<b>{names}</b> connected. It joins from the next take.",
+    "removed": "<b>{names}</b> removed.",
+    "oneFormat": "At least one output format must be on; WAV per channel was left on.",
+    "bootFailed": "Couldn't start"
+  },
+  "backend": {
+    "drift": "{device}: measured rate is far from nominal ({ppm} ppm); nominal rate used",
+    "silentTrack": "{name} ({device}) gave no signal",
+    "denoiseRate": "Noise reduction only works in a 48 kHz session; this take is {rate} kHz, so it was skipped",
+    "joinNextTake": "A device turned on during a take joins from the next take"
+  },
+  "player": {
+    "loading": "Reading recordings…",
+    "none": "No recordings yet. Every take you record is listed here.<br><br>Folder: {dir}",
+    "group": {
+      "one": "{session} · {n} take",
+      "other": "{session} · {n} takes"
+    },
+    "channels": {
+      "one": "{n} channel",
+      "other": "{n} channels"
+    },
+    "cleanBadge": "clean",
+    "markers": {
+      "one": "{n} marker",
+      "other": "{n} markers"
+    },
+    "pickTitle": "Pick a take",
+    "pickBody": "Open a recording from the list on the left. Each channel comes in as its own lane; mute or solo them one by one and switch between the raw and clean versions.",
+    "play": "Play",
+    "pause": "Pause",
+    "version": "Version",
+    "noRaw": "Raw channel files weren't saved",
+    "noClean": "This take wasn't cleaned",
+    "colChannel": "Channel",
+    "colListen": "Listen",
+    "rawFallback": " · no clean copy, playing raw",
+    "mute": "Mute ({n})",
+    "muteAria": "Mute {name}",
+    "soloAria": "Solo {name}",
+    "volAria": "{name} volume",
+    "openFailed": "{take} couldn't be opened: {err}",
+    "missing": "{take} couldn't be opened: some channel files are missing."
+  },
+  "demo": {
+    "output": "Demo output",
+    "session": "Episode 14"
+  },
+  "settings": {
+    "general": "General",
+    "appearance": "Appearance",
+    "language": "Language",
+    "updates": "Updates",
+    "about": "About",
+    "folder": "Recording folder",
+    "folderHint": "Every take is saved in its own folder: folder › session › S01-T01.",
+    "change": "Change…",
+    "rate": "Sample rate",
+    "rateHint": "48 kHz matches video and DJI receivers. Noise reduction works only at 48 kHz.",
+    "formats": "Files written for each take",
+    "cleanCopies": "Write clean copies",
+    "cleanCopiesHint": "After each take, a cleaned file is written next to every channel using the cleanup chosen on its lane. The raw recording is always kept.",
+    "reset": "Reset settings",
+    "resetHint": "Forgets device names, colours, cleanup choices and the scene/take counter. Recordings are not touched.",
+    "resetBtn": "Reset",
+    "resetConfirm": "Click again to reset",
+    "theme": "Colour theme",
+    "themeDark": "Slate",
+    "themeDarkHint": "Dark, for dim rooms and long sessions",
+    "themeLight": "Daylight",
+    "themeLightHint": "Light, for bright rooms and location shoots",
+    "themeSystem": "Match macOS",
+    "themeSystemHint": "Follows the system appearance",
+    "langTitle": "Interface language",
+    "langHint": "Translations are plain JSON files that anyone can add or improve.",
+    "coverage": "{pct}% translated",
+    "by": "Translated by {names}",
+    "langHelp": "Add your language on GitHub",
+    "version": "Version {v}",
+    "autoUpdate": "Check for updates at launch",
+    "autoUpdateHint": "Only asks GitHub whether a newer version exists. Nothing is installed until you click.",
+    "check": "Check now",
+    "checking": "Checking…",
+    "upToDate": "You're on the latest version.",
+    "available": "Version {v} is available.",
+    "notes": "What's new",
+    "install": "Download and install",
+    "downloading": "Downloading… {pct}%",
+    "downloadingNoPct": "Downloading…",
+    "ready": "The update is installed. Restart to use it.",
+    "restart": "Restart",
+    "finishTake": "Finish the take before restarting.",
+    "checkFailed": "Couldn't check for updates: {err}",
+    "installFailed": "The update failed: {err}",
+    "demoUpdates": "Updates work in the installed app.",
+    "updateNotice": "Chips Sound {v} is available.",
+    "updateNoticeAction": "See update",
+    "madeBy": "Made by",
+    "studio": "Studio",
+    "source": "Source code",
+    "issue": "Report a problem",
+    "license": "Licence",
+    "licenseText": "Apache License 2.0: free to use, change and share.",
+    "website": "Website"
+  }
+}

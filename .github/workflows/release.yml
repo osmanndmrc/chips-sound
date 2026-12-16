@@ -1,0 +1,57 @@
+# Builds a universal (Apple Silicon + Intel) macOS app and publishes a GitHub
+# Release with the DMG and the signed updater bundle + latest.json, which the
+# app's auto-updater reads from releases/latest.
+#
+# Release: bump "version" in src-tauri/tauri.conf.json and package.json, commit,
+# then `git tag v0.2.0 && git push origin v0.2.0`.
+#
+# Needs one repository secret: TAURI_SIGNING_PRIVATE_KEY (contents of the
+# private updater key). Add TAURI_SIGNING_PRIVATE_KEY_PASSWORD only if the key
+# has a password.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+
+      - run: npm ci
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          tagName: ${{ github.ref_name }}
+          releaseName: Chips Sound ${{ github.ref_name }}
+          releaseBody: |
+            Download **Chips Sound_*_universal.dmg** below, open it and drag Chips Sound to Applications.
+            First launch: right-click the app › Open (the app is not notarized by Apple).
+            Already installed? The app updates itself from Settings › Updates.
+          releaseDraft: false
+          prerelease: false
+          includeUpdaterJson: true
+          args: --target universal-apple-darwin

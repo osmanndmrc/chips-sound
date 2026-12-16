@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.DS_Store
+.impeccable/config.local.json
+.impeccable/review/
+*.key
+*.key.pub
+.env*
+.impeccable/hook.cache.json

@@ -1,0 +1,35 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Main window permissions",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:allow-open",
+    "opener:allow-reveal-item-in-dir",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        {
+          "url": "https://github.com/osmanndmrc/*"
+        },
+        {
+          "url": "https://osmandemirci.com.tr*"
+        },
+        {
+          "url": "https://www.papership.digital*"
+        },
+        {
+          "url": "https://chips.papership.digital*"
+        },
+        {
+          "url": "x-apple.systempreferences:*"
+        }
+      ]
+    },
+    "updater:default",
+    "process:allow-restart"
+  ]
+}
