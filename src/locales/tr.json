@@ -190,7 +190,7 @@
   },
   "player": {
     "loading": "Kayıtlar okunuyor…",
-    "none": "Henüz kayıt yok. Kaydettiğin her take burada listelenir.<br><br>Klasör: {dir}",
+    "none": "Bu klasörde henüz kayıt yok. Kaydettiğin her take burada listelenir; başka yere kaydedilmiş take'leri dinlemek için üstteki düğmeyle o klasörü aç.<br><br>Klasör: {dir}",
     "group": {
       "other": "{session} · {n} take"
     },
@@ -216,7 +216,9 @@
     "soloAria": "{name} solo",
     "volAria": "{name} ses",
     "openFailed": "{take} açılamadı: {err}",
-    "missing": "{take} açılamadı: bazı kanal dosyaları eksik."
+    "missing": "{take} açılamadı: bazı kanal dosyaları eksik.",
+    "folder": "Klasör · {name}",
+    "pickFolder": "Başka bir klasör aç"
   },
   "demo": {
     "output": "Demo çıkışı",

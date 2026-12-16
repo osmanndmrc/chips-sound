@@ -746,9 +746,15 @@ function takeId(tk: TakeInfo) {
 }
 
 function renderTakeList(): string {
-  if (state.takesLoading && !state.takes.length) return `<p class="rail-empty">${t("player.loading")}</p>`;
+  const dir = state.prefs.outputDir;
+  const head = `
+    <div class="rail-head">
+      <span class="cond" title="${esc(dir)}">${t("player.folder", { name: dir.split("/").filter(Boolean).pop() ?? dir })}</span>
+      <button class="icon-btn" data-act="folder" aria-label="${ta("player.pickFolder")}" title="${ta("player.pickFolder")}" ${state.recording ? "disabled" : ""}>${icon.folder}</button>
+    </div>`;
+  if (state.takesLoading && !state.takes.length) return `${head}<p class="rail-empty">${t("player.loading")}</p>`;
   if (!state.takes.length) {
-    return `<p class="rail-empty">${t("player.none", { dir: state.prefs.outputDir })}</p>`;
+    return `${head}<p class="rail-empty">${t("player.none", { dir })}</p>`;
   }
   const groups = new Map<string, TakeInfo[]>();
   for (const tk of state.takes) {
@@ -756,7 +762,7 @@ function renderTakeList(): string {
     groups.get(tk.session)!.push(tk);
   }
   const sel = state.player?.take.dir;
-  return [...groups].map(([session, takes]) => `
+  return head + [...groups].map(([session, takes]) => `
     <section class="tk-group">
       <div class="rail-head"><span class="cond">${t("player.group", { session, n: takes.length })}</span></div>
       ${takes.map((tk) => `
@@ -1459,6 +1465,7 @@ app.addEventListener("click", async (ev) => {
       if (!picked) return;
       p.outputDir = picked;
       refreshDisk();
+      if (state.view === "play") refreshTakes();
       break;
     }
     case "fx": {
@@ -1610,7 +1617,9 @@ async function boot() {
   const engine = await createEngine();
   state.engine = engine;
   state.version = await engine.appVersion().catch(() => __APP_VERSION__);
-  if (!state.prefs.outputDir) state.prefs.outputDir = await engine.defaultOutputDir();
+  // Also moves Music/chips-sound (the pre-rename folder) to Music/Chips Sound on first run.
+  const defaultDir = await engine.defaultOutputDir();
+  if (!state.prefs.outputDir || /\/Music\/chips-sound\/?$/.test(state.prefs.outputDir)) state.prefs.outputDir = defaultDir;
   engine.on("levels", onLevels);
   engine.on("devices", onDevices);
   engine.on("playback", onPlayback);

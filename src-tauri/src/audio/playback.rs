@@ -550,3 +550,19 @@ mod tests {
         assert_eq!(peaks(t.tracks[0].raw.as_ref().unwrap()).unwrap(), p);
     }
 }
+
+#[cfg(test)]
+mod real {
+    /// `CHIPS_DIR=~/Music/Chips\ Sound cargo test --lib real_takes -- --ignored --nocapture`
+    #[test]
+    #[ignore]
+    fn real_takes() {
+        let dir = std::env::var("CHIPS_DIR").expect("CHIPS_DIR");
+        for t in super::list_takes(&dir) {
+            println!("{} S{:02}-T{:02} {:.1}s tracks={} markers={}", t.session, t.scene, t.take, t.duration_secs, t.tracks.len(), t.markers.len());
+            for tr in &t.tracks {
+                println!("  {} raw={} clean={}", tr.name, tr.raw.is_some(), tr.clean.is_some());
+            }
+        }
+    }
+}

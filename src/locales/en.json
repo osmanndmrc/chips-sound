@@ -197,7 +197,7 @@
   },
   "player": {
     "loading": "Reading recordings…",
-    "none": "No recordings yet. Every take you record is listed here.<br><br>Folder: {dir}",
+    "none": "No recordings in this folder yet. Every take you record is listed here; to listen to takes saved somewhere else, open their folder with the button above.<br><br>Folder: {dir}",
     "group": {
       "one": "{session} · {n} take",
       "other": "{session} · {n} takes"
@@ -226,7 +226,9 @@
     "soloAria": "Solo {name}",
     "volAria": "{name} volume",
     "openFailed": "{take} couldn't be opened: {err}",
-    "missing": "{take} couldn't be opened: some channel files are missing."
+    "missing": "{take} couldn't be opened: some channel files are missing.",
+    "folder": "Folder · {name}",
+    "pickFolder": "Open another folder"
   },
   "demo": {
     "output": "Demo output",

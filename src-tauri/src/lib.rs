@@ -83,11 +83,17 @@ fn disk_free_bytes(path: String) -> u64 {
 
 #[tauri::command]
 fn default_output_dir() -> String {
-    dirs::audio_dir()
-        .or_else(dirs::home_dir)
-        .map(|d| d.join("Chips Sound"))
-        .map(|d| d.display().to_string())
-        .unwrap_or_else(|| "~/Music/Chips Sound".into())
+    let Some(base) = dirs::audio_dir().or_else(dirs::home_dir) else {
+        return "~/Music/Chips Sound".into();
+    };
+    let dir = base.join("Chips Sound");
+    // Before the rename the app recorded into Music/chips-sound. Move it once so
+    // old takes show up under Listen; leave it alone if both exist.
+    let legacy = base.join("chips-sound");
+    if legacy.is_dir() && !dir.exists() {
+        let _ = std::fs::rename(&legacy, &dir);
+    }
+    dir.display().to_string()
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
