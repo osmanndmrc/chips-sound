@@ -55,7 +55,7 @@ function loadPrefs(): Prefs {
     scene: 1,
     take: 1,
     outputDir: "",
-    formats: { perChannel: true, multichannel: true, mixdown: false },
+    formats: { perChannel: true, multichannel: true, mixdown: true },
     sampleRate: 48000,
     colorCursor: 0,
     cleanCopies: true,

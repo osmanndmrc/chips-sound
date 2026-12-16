@@ -27,7 +27,7 @@ Podcast ve röportaj, video çekiminde ses, saha kaydı, uzun toplantı ve dersl
 
 - **Her kanal ayrı bir kayıt.** İstediğin kadar giriş cihazı aynı anda (USB, dahili ve Bluetooth bir arada); Audio MIDI Ayarları'nda Birleşik Aygıt kurmana gerek yok. Her kanal tek tek açılır, adlandırılır, kazancı ayarlanır ve dinlenir.
 - **Kaymayı düzelten hizalama.** Her cihaz kendi saatiyle çalışır. Take bitince Chips Sound her cihazın gerçek örnekleme hızını ölçer, oturum hızına yeniden örnekler ve bütün kanalları hizalar.
-- **Üç çıktı biçimi.** Kanal başına 24-bit WAV, bütün kanalları taşıyan çok kanallı WAV ve konuşmacıları sağa sola dağıtan isteğe bağlı stereo miks. İşaretler `markers.csv`'ye, take bilgileri `take.json`'a yazılır.
+- **Üç çıktı biçimi.** Kanal başına 24-bit WAV, bütün kanalları taşıyan çok kanallı WAV ve dinlemek için bütün sesleri ortada toplayan stereo miks. Çok kanallı dosya, kurgu programları için her kanalı ayrı tutar (QuickTime gibi bir oynatıcı 1. kanalı sola, 2. kanalı sağa koyar; bu normaldir). İşaretler `markers.csv`'ye, take bilgileri `take.json`'a yazılır.
 - **Canlı ve kayıt sonrası temizlik.** Gürültü azaltma, netlik (EQ ve kompresör), -16 LUFS seviye eşitleme ve konuşmayan kanalı kısan kapı. Ham kayda hiç dokunulmaz.
 - **Canlı dinleme.** Herhangi bir kanalı kulaklıktan dinle, `T` ile ham ve temiz arasında geç.
 - **Çok kanallı oynatma.** Her take konuşmacı başına bir şeritle açılır: sustur, solo, ses, işaretler, dalga formunda gezinme, aynı noktadan ham/temiz karşılaştırma.

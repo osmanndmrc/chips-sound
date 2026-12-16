@@ -1,6 +1,6 @@
 [package]
 name = "chips-sound"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Multichannel, multi-device recorder for macOS"
 authors = ["Osman Demirci"]

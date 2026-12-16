@@ -27,7 +27,7 @@ Made for podcasts and interviews, audio for video shoots, field recording, and l
 
 - **Every channel is a track.** Any number of input devices at once (USB, built-in and Bluetooth together) with no Aggregate Device to build in Audio MIDI Setup. Each channel can be armed, named, gain-trimmed and listened to on its own.
 - **Drift-corrected alignment.** Each device runs on its own clock. After a take, Chips Sound measures every device's real sample rate, resamples to the session rate and lines all tracks up.
-- **Three output formats.** One 24-bit WAV per channel, one multichannel WAV with every track, and an optional stereo mix with speakers spread left to right. Markers go to `markers.csv`, take details to `take.json`.
+- **Three output formats.** One 24-bit WAV per channel, one multichannel WAV with every track, and a stereo mix with every voice centred, for listening. The multichannel file keeps each track on its own channel for editors (a player like QuickTime will put track 1 on the left and track 2 on the right; that is expected). Markers go to `markers.csv`, take details to `take.json`.
 - **Cleanup, live and after the take.** Noise reduction, clarity EQ and compression, loudness levelling to -16 LUFS, and a gate for speakers who aren't talking. The raw recording is never touched.
 - **Live monitoring.** Listen to any channel on headphones and flip between raw and clean with `T`.
 - **Multitrack playback.** Every take opens with one lane per speaker: mute, solo, level, markers, scrubbing, raw/clean A/B from the same position.

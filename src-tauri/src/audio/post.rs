@@ -213,7 +213,7 @@ fn align_track(raw: &Path, out: &Path, source_rate: f64, rate: u32, offset_secs:
 }
 
 /// Interleave aligned tracks into one multichannel file and/or an
-/// equal-power-panned stereo mix. Shorter tracks are padded with silence.
+/// centred stereo mix. Shorter tracks are padded with silence.
 fn combine(tracks: &[(PathBuf, String)], rate: u32, multi: Option<&Path>, mix: Option<&Path>) -> Result<()> {
     let n = tracks.len();
     if n == 0 {
@@ -235,14 +235,10 @@ fn combine(tracks: &[(PathBuf, String)], rate: u32, multi: Option<&Path>, mix: O
         None => None,
     };
 
-    // Spread speakers across the stereo field; one track sits in the centre.
-    let pans: Vec<(f32, f32)> = (0..n)
-        .map(|i| {
-            let pos = if n == 1 { 0.5 } else { 0.2 + 0.6 * i as f32 / (n - 1) as f32 };
-            let a = pos * std::f32::consts::FRAC_PI_2;
-            (a.cos(), a.sin())
-        })
-        .collect();
+    // Every voice sits in the centre: listeners expect a speaker in both ears,
+    // not one guest per side. (Equal-power centre: -3 dB per side.)
+    let c = std::f32::consts::FRAC_1_SQRT_2;
+    let pans: Vec<(f32, f32)> = vec![(c, c); n];
     let mix_gain = 1.0 / (n as f32).sqrt();
 
     for _ in 0..len {

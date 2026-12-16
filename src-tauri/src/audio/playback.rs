@@ -2,7 +2,7 @@
 //!
 //! Takes are found by their `take.json`. Playback streams every track from disk
 //! (so hour-long takes cost no RAM), mixes them with per-track mute/solo/gain
-//! and the same stereo spread as the mixdown, and plays on the default output.
+//! and the same centred mix as the mixdown, and plays on the default output.
 //! A dedicated thread owns the cpal output stream (not `Send` on macOS).
 
 use std::fs::File;
@@ -306,14 +306,10 @@ struct Session {
     bufs: Vec<Vec<f32>>,
 }
 
+/// Same as the mixdown: every track centred in both ears.
 fn pans(n: usize) -> Vec<(f32, f32)> {
-    (0..n)
-        .map(|i| {
-            let pos = if n == 1 { 0.5 } else { 0.2 + 0.6 * i as f32 / (n - 1) as f32 };
-            let a = pos * std::f32::consts::FRAC_PI_2;
-            (a.cos(), a.sin())
-        })
-        .collect()
+    let c = std::f32::consts::FRAC_1_SQRT_2;
+    vec![(c, c); n]
 }
 
 fn effective(mix: &[TrackMix], pans: &[(f32, f32)]) -> Vec<(f32, f32)> {
